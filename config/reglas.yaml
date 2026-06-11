@@ -1,0 +1,46 @@
+# Reglas de validación para contratos de arrendamiento
+
+dni:
+  required: true
+  regex: "^[0-9]{8}[A-Z]$"
+  mensaje_error: "DNI no cumple el formato 8 dígitos + letra mayúscula"
+
+email:
+  required: true
+  regex: "^[^@]+@[^@]+\\.[^@]+$"
+  mensaje_error: "Email debe contener @ y un punto después"
+
+iban:
+  required: true
+  regex: "^ES[0-9]{22}$"
+  mensaje_error: "IBAN debe empezar por ES y tener exactamente 24 caracteres"
+
+fecha_inicio:
+  required: true
+  formato: "DD/MM/YYYY"
+  mensaje_error: "Fecha inicio debe tener formato DD/MM/YYYY"
+
+fecha_fin:
+  required: true
+  formato: "DD/MM/YYYY"
+  posterior_a: fecha_inicio
+  mensaje_error: "Fecha fin debe tener formato DD/MM/YYYY y ser posterior a fecha inicio"
+
+importe_mensual:
+  required: true
+  minimo: 0
+  maximo: 10000
+  mensaje_error: "Importe mensual debe ser numérico, mayor que 0 y menor que 10000"
+
+nombre_inquilino:
+  required: true
+  min_longitud: 3
+  mensaje_error: "Nombre del inquilino no puede estar vacío y debe tener mínimo 3 caracteres"
+
+direccion:
+  required: true
+  mensaje_error: "Dirección no puede estar vacía"
+
+ciudad:
+  required: true
+  mensaje_error: "Ciudad no puede estar vacía"

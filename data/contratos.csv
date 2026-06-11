@@ -1,0 +1,16 @@
+id_contrato,nombre_inquilino,dni,email,iban,fecha_inicio,fecha_fin,importe_mensual,direccion,ciudad
+C001,Juan García,12345678A,juan.garcia@email.com,ES1234567890123456789012,01/01/2024,31/12/2024,850.50,Calle Mayor 15,Madrid
+C002,María López,87654321B,maria.lopez@gmail.com,ES9876543210987654321098,15/02/2024,15/02/2025,1200.00,Avenida Libertad 42,Barcelona
+C003,Carlos Ruiz,1234A,carlos.ruiz@yahoo.com,ES1111222233334444555566,01/03/2024,01/02/2024,950.75,Plaza España 8,Valencia
+C004,Ana Martínez,98765432C,ana.martinez@outlook.com,ES5555666677778888999900,10/04/2024,10/04/2025,750.25,Calle del Sol 23,Sevilla
+C005,Pedro Sánchez,56789012D,pedro.sanchez@empresa.com,ES9999000011112222333344,20/05/2024,20/05/2025,1100.00,Paseo de la Reforma 67,Bilbao
+C006,Laura González,34567890E,laura.gonzalez@pro.net,ES123456789012345678901235,01/06/2024,01/12/2024,-500.00,Calle Real 45,Zaragoza
+C007,Miguel Ángel,ABC12345,miguel.angel@dominio.org,ES7777888899990000111122,15/07/2024,15/07/2025,890.50,Avenida de la Castellana 101,Málaga
+C008,Carmen Rodríguez,23456789G,carmen.rodriguez@test.com,ES3333444455556666777788,01/08/2024,01/08/2025,1350.00,Calle de la Paz 12,Murcia
+C009,José Fernández,67890123H,jose.fernandez.empresa.com,ES6666777788889999000011,10/09/2024,10/09/2025,975.00,Gran Vía 34,Alicante
+C010,Isabel Torres,89012345I,isabel.torres@mail.com,ES0000111122223333444455,01/10/2024,01/10/2025,680.25,Rambla de Catalunya 56,Granada
+C011,Francisco Jiménez,45678901J,francisco.jimenez@correo.es,ES8888999900001111222233,20/11/2024,20/11/2025,1050.00,Calle de Alcalá 89,Valladolid
+C012,Dolores Navarro,01234567K,dolores.navarro@online.com,ES4444555566667777888899,01/12/2024,01/12/2025,725.50,Paseo del Prado 23,Córdoba
+C013,Antonio Ramos,34567890L,antonio.ramos@web.net,ES2222333344445555666677,15/12/2024,15/01/2024,1150.00,Calle de Serrano 67,Vigo
+C014,María del Carmen,123456789,maria.carmen@site.org,ES1111222233334444555566,01/02/2024,01/02/2025,820.75,Avenida de América 34,Oviedo
+C015,Luis Alberto,78901234N,luis.alberto@info.com,ES999900001111222233334445,01/03/2024,01/03/2025,990.00,Calle de Velázquez 12,Santander
